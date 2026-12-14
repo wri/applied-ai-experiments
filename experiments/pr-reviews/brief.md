@@ -52,7 +52,7 @@ We collected qualitative feedback from few observers about the behavior of Githu
 
 ## Learnings
 
-- The-pr-agent works well enough for most WRI needs and has been enabled of multiple WRI repositories.
+- The-pr-agent works well enough for most WRI needs and has been enabled on multiple WRI repositories.
 
 ---
 
