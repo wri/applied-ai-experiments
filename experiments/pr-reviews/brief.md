@@ -58,7 +58,7 @@ We collected qualitative feedback from few observers about the behavior of Githu
 
 ## After
 
-**Outcome:** Confirmed that the-pr-agent works and have deployed it to many WRI repositories.
+**Outcome:** Confirmed that the-pr-agent works and we have deployed it to many WRI repositories.
 
 ### Signal check
 
