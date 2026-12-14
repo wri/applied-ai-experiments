@@ -70,7 +70,7 @@ varies quite a bit, but folks should plan for $5/month per repository.
 
 ### What happened?
 
-The-pr-agent was added to first one repository. Passing that test, it was added to more individually, and finally deployed to central WRI `.github` repository with shims in each individual repository.  This federated model allows for the most of the code to live in a central place while allowing it's use by multiple repositories.  As soon as the central code is changed, all new PRs in the affected repositories get the new definition.
+The-pr-agent was added to one repository first. Passing that test, it was added to more individually, and finally deployed to the central WRI `.github` repository with shims in each individual repository. This federated model allows most of the code to live in a central place while allowing its use by multiple repositories. As soon as the central code is changed, all new PRs in the affected repositories get the new definition.
 
 There is also a central organization level Github secret `OPENROUTER_PR_AGENT` that is applied to several individual repositories.  There is an OpenRouter key created for pr-agent (shared by all WRI repositories)
 that is used for this purpose.
