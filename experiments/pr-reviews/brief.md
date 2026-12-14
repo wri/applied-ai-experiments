@@ -43,9 +43,9 @@ We collected qualitative feedback from few observers about the behavior of Githu
 
 ### What are the boundaries?
 
-- The experiment focuses on Github PR code reviews.  There are tools that review local git commits, but they are out scope.
-- pr-agent has been setup primarily in `.github` WRI repository and an OpenRouter key created and set on github as an organzation key, explicity enabled for some repos.  Other repos wanting this need to add a commit a little shim pr-agent github workflow and add the org in the secret.
-- We did not investigate how to get the-pr-agent to have code reviews similar to Github reviews when they were different.
+- The experiment focuses on GitHub PR code reviews. There are tools that review local Git commits, but they are out of scope.
+- pr-agent has been set up primarily in the WRI `.github` repository, with an OpenRouter key created and stored in GitHub as an organization secret, explicitly enabled for some repos. Other repos wanting this need to add a small shim pr-agent GitHub workflow and grant the org secret access to the repo.
+- We did not investigate how to get the-pr-agent to have code reviews similar to GitHub reviews when they were different.
 - The environmental effects of using a smaller or more specialized model were not measured.
 
 ---
