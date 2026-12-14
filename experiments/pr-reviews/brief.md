@@ -77,9 +77,9 @@ that is used for this purpose.
 
 ### What would you recommend?
 
-All WRI repositories should be using this.  There are two tasks to add a new repository
-1. Copy the shim from any of the repositories.  E.g. [AskWRI](https://github.com/wri/askwri/blob/qa/.github/workflows/pr-agent.yml).
-1. Add the repository to the organization [secret](https://github.com/organizations/wri/settings/secrets/actions/OPENROUTER_PR_AGENT).
+All WRI repositories should be using this. There are two tasks to add a new repository:
+1. Copy the shim from any of the repositories. E.g. [AskWRI](https://github.com/wri/askwri/blob/qa/.github/workflows/pr-agent.yml).
+2. Add the repository to the organization [secret](https://github.com/organizations/wri/settings/secrets/actions/OPENROUTER_PR_AGENT).
 
 
 ### What decisions and tradeoffs came up along the way?
