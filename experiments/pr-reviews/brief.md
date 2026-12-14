@@ -16,7 +16,7 @@ demo:
 
 # Testing automated code reviews
 
-> An experiment testing how good are AI generated code reviews for Github Pull Requests
+> An experiment testing how good AI-generated code reviews are for GitHub pull requests
 
 ## Before
 
