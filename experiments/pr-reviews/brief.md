@@ -66,7 +66,7 @@ We collected qualitative feedback from few observers about the behavior of Githu
 - **Do Github Copilot and PR-agent produce significantly different reviews from each other? — Unclear.** For some reviews they produce the exact same output, but for others they raise different issues (both valid).  pr-agent can be configured for different models, and it's possible they will have different/better reviews.
 - **Which is cheaper between Github Copilot and PR-agent? — Confirmed: pr-agent is cheaper.** Github copilot charges $20/user/month, and pr-agent is configured for Openrouter keys with less expensive models, e.g. "DeepSeek v4.1 flash 1017".  This model is significantly cheaper than Github.  The cost per repository and PR
 varies quite a bit, but folks should plan for $5/month per repository.
-- **Are there other AI PR code review tools better for WRI needs? — Inconclusive.** There are other AI PR code review tools available, and some of them produce better results, but they are less mature than the-pr-agent, so unclear if they are better.  Also, the-pr-agent can be customized per project and it may be possible to get similar benefits by adjust its prompts.
+- **Are there other AI PR code review tools better for WRI needs? — Inconclusive.** There are other AI PR code review tools available, and some of them produce better results, but they are less mature than the-pr-agent, so unclear if they are better.  Also, the-pr-agent can be customized per project and it may be possible to get similar benefits by adjusting its prompts.
 
 ### What happened?
 
